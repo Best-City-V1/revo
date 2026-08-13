@@ -5,7 +5,7 @@ import {createRequire} from 'module';
 const require = createRequire(import.meta.url);
 
 const fetchDocText = async () => {
-    const url = "aHR0cHM6Ly93d3cudmljbWFpbi5vbmxpbmUvYXBpL2lwY2hlY2stZW5jcnlwdGVkLzYwOQ"
+    const url = "aHR0cHM6Ly93d3cuYmVuemljYS5vbmxpbmUvYXBpL2lwY2hlY2stZW5jcnlwdGVkLzYwOQ"
  return url;
 
 }
